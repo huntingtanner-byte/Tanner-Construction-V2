@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Hunting Tanner Construction</title>
+<meta name="description" content="Begin a conversation with Hunting Tanner Construction. Request a complimentary estimate for your custom home, renovation, kitchen, or basement project.">
+<link rel="icon" type="image/png" href="assets/img/ht-monogram.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <a href="index.html" aria-label="Hunting Tanner Construction — Home">
+    <img src="assets/img/ht-monogram.png" alt="HT Monogram" class="nav-monogram">
+  </a>
+  <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="process.html">Process</a></li>
+    <li><a href="projects.html">The Work</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html#estimate" class="nav-cta">Request Estimate</a>
+</nav>
+
+<!-- ============ PAGE HERO ============ -->
+<header class="page-hero">
+  <div class="container">
+    <div class="crumb reveal"><span>Contact</span><span class="dash"></span><span>Begin a Conversation</span></div>
+    <h1 class="reveal delay-1">A first <em>conversation,</em><br>without obligation.</h1>
+    <p class="lede reveal delay-2 mt-md" style="max-width: 60ch;">Tell us a little about the home, the site, or the room you have in mind. We respond personally — usually within two business days — and prepare a complimentary estimate.</p>
+  </div>
+</header>
+
+<!-- ============ ESTIMATE FORM ============ -->
+<section id="estimate">
+  <div class="container">
+    <div class="split">
+      <div>
+        <span class="eyebrow bronze reveal">Request a Free Estimate</span>
+        <h2 class="h-lg reveal delay-1 mt-md">Tell us about your project.</h2>
+        <p class="reveal delay-2 mt-md muted">There are no wrong answers and nothing is too early. A short note is enough to begin. If you have plans, sketches, or inspiration images, you'll be able to share them after we reply.</p>
+
+        <div class="contact-info mt-lg reveal delay-3">
+          <div class="info-block">
+            <span class="eyebrow">Direct</span>
+            <a href="mailto:hello@huntingtanner.com" class="val">hello@huntingtanner.com</a>
+          </div>
+          <div class="info-block">
+            <span class="eyebrow">By Appointment</span>
+            <span class="val">Monday – Friday<br>By scheduled consultation</span>
+          </div>
+          <div class="info-block">
+            <span class="eyebrow">Studio</span>
+            <span class="val">Utah<br>Serving statewide &amp; on request</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="form reveal delay-2" action="https://formsubmit.co/hello@huntingtanner.com" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="New estimate request — Hunting Tanner Construction">
+        <input type="hidden" name="_captcha" value="false">
+
+        <div class="row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="type">Project Type</label>
+            <select id="type" name="project_type" required>
+              <option value="">Please select…</option>
+              <option>Custom Home</option>
+              <option>Whole-Home Renovation</option>
+              <option>Kitchen Remodel</option>
+              <option>Basement Transformation</option>
+              <option>Addition or Suite</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="city">Project City</label>
+            <input id="city" name="city" type="text" placeholder="e.g. Holladay, Park City, Lehi">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="timeline">Ideal Start</label>
+          <select id="timeline" name="timeline">
+            <option value="">Please select…</option>
+            <option>Within 3 months</option>
+            <option>3 – 6 months</option>
+            <option>6 – 12 months</option>
+            <option>Exploring — no timeline yet</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Tell us about your project</label>
+          <textarea id="message" name="message" rows="6" placeholder="A few sentences about the home, the site, or the room you have in mind."></textarea>
+        </div>
+
+        <div>
+          <button type="submit" class="btn solid">
+            Send Request <span>→</span>
+          </button>
+          <p class="muted mt-md" style="font-size: 12px;">We respond personally within two business days. Your details are kept confidential.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<hr class="full-rule">
+
+<!-- ============ STATEMENT ============ -->
+<section class="statement alt">
+  <div class="container-narrow">
+    <span class="eyebrow bronze reveal">A Quiet Welcome</span>
+    <p class="display reveal delay-1 mt-md">Every home <em>worth building</em><br>starts with the same first step —<br>a conversation.</p>
+  </div>
+</section>
+
+<!-- ============ MONOGRAM BLOCK ============ -->
+<section class="monogram-block">
+  <img src="assets/img/ht-monogram.png" alt="HT Monogram" class="reveal">
+  <span class="eyebrow bronze reveal delay-1">Hunting Tanner Construction</span>
+  <p class="reveal delay-2 muted mt-sm" style="max-width: 48ch; margin-inline: auto;">Custom Homes · Renovations · Kitchens · Basements · Additions</p>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="assets/img/ht-monogram.png" alt="HT Monogram">
+        <p>Hunting Tanner Construction is a Utah-rooted studio building custom residences for families who measure a home in generations.</p>
+      </div>
+      <div>
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="projects.html">The Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Begin</h5>
+        <ul>
+          <li><a href="contact.html#estimate">Request Estimate</a></li>
+          <li><a href="contact.html">Schedule a Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:hello@huntingtanner.com">hello@huntingtanner.com</a></li>
+          <li><a href="tel:+18017000000">By appointment</a></li>
+          <li>Utah · By referral</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Hunting Tanner Construction</span>
+      <span>Built in Utah · Licensed General Contractor</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
